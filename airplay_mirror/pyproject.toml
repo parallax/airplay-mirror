@@ -5,16 +5,16 @@ description = "Virtual AirPlay speakers that relay audio to groups of real AirPl
 readme = "DOCS.md"
 license = { text = "MIT" }
 requires-python = ">=3.11"
-dependencies = ["aiohttp>=3.10,<4", "aiomqtt>=2.3,<3"]
+dependencies = ["aiohttp>=3.14.5", "aiomqtt>=2.5.1"]
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "pytest-asyncio>=0.24", "ruff>=0.6", "pillow>=10"]
+dev = ["pytest>=9.2.0", "pytest-asyncio>=1.5.0", "ruff>=0.17.6", "pillow>=13.0.0"]
 
 [project.scripts]
 airplay-mirror = "airplay_mirror.__main__:main"
 
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=83"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
